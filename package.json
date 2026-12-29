@@ -1,0 +1,54 @@
+{
+  "name": "@portfolio/random-user-api",
+  "version": "0.1.0",
+  "description": "MERN developer test-data service",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "dev:api": "tsx watch apps/api/src/index.ts",
+    "dev:web": "npm run dev --workspace apps/web -- --host 0.0.0.0",
+    "build:api": "tsc -p tsconfig.json",
+    "build:web": "npm run build --workspace apps/web",
+    "build": "npm run build:api && npm run build:web",
+    "start": "node dist/apps/api/src/index.js",
+    "test:integration": "node --env-file=.env --test --test-reporter=spec tests/integration/*.test.mjs",
+    "test:unit": "vitest run tests/unit",
+    "administrator:create": "node dist/scripts/create-administrator.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pjeffery/random-user-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/pjeffery/random-user-api/issues"
+  },
+  "homepage": "https://github.com/pjeffery/random-user-api#readme",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "private": true,
+  "dependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongodb": "^8.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.10",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "workspaces": [
+    "apps/web"
+  ]
+}

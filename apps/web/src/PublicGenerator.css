@@ -1,0 +1,195 @@
+.public-generator {
+  max-width: 1050px;
+  margin-inline: auto;
+}
+
+.public-topbar,
+.public-results-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.public-header {
+  margin-bottom: 28px;
+}
+
+.public-generator a {
+  color: #93c5fd;
+  text-underline-offset: 4px;
+}
+
+.public-controls {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.public-controls label {
+  flex: 1;
+  min-width: 180px;
+}
+
+.public-hint {
+  font-size: 0.875rem;
+  color: #94a3b8;
+}
+
+.public-feedback {
+  min-height: 1.5em;
+  color: #86efac;
+}
+
+.public-results-heading h2 {
+  margin-block: 6px;
+  overflow-wrap: anywhere;
+}
+
+.public-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 0;
+}
+
+.public-field {
+  padding: 14px;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  min-width: 0;
+}
+
+.public-field dt {
+  color: #94a3b8;
+  font-size: 0.8rem;
+  margin-bottom: 8px;
+}
+
+.public-field dd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0;
+}
+
+.public-field dd span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+
+.public-copy {
+  flex-shrink: 0;
+  font-size: 0.8rem;
+  padding: 6px 10px;
+}
+
+@media (max-width: 650px) {
+  .public-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .public-controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .public-controls label {
+    min-width: 0;
+  }
+}
+
+/* Tabbed identity presentation */
+
+.public-tabs {
+  display: flex;
+  gap: 4px;
+  margin-top: 24px;
+  border-bottom: 1px solid #475569;
+  overflow-x: auto;
+}
+
+.public-tabs button {
+  flex: 1;
+  white-space: nowrap;
+  background: transparent;
+  color: #94a3b8;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  padding: 12px 16px;
+}
+
+.public-tabs button:hover {
+  color: #e2e8f0;
+  background: #334155;
+}
+
+.public-tabs button.selected {
+  color: #93c5fd;
+  border-bottom-color: #60a5fa;
+  font-weight: 600;
+}
+
+.public-tabs button:focus-visible,
+.public-copy:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: -3px;
+}
+
+.public-fields {
+  display: block;
+  margin: 12px 0 0;
+}
+
+.public-field {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  padding: 10px 4px;
+  border: 0;
+  border-bottom: 1px solid #334155;
+  border-radius: 0;
+}
+
+.public-field:last-child {
+  border-bottom: 0;
+}
+
+.public-field dt {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.public-field dd {
+  min-height: 32px;
+}
+
+.public-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 8px;
+  background: transparent;
+}
+
+@media (max-width: 650px) {
+  .public-tabs button {
+    flex: 0 0 auto;
+    padding: 12px;
+    font-size: 0.875rem;
+  }
+
+  .public-field {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+    padding: 10px 0;
+  }
+}
