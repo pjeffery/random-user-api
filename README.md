@@ -19,3 +19,7 @@ See docs/deployment.md for container runtime and administrator provisioning.
 ## Engineering approach
 
 AI-assisted implementation is guided by explicit requirements, human code review, automated tests and security checks. This standalone portfolio snapshot is separate from production infrastructure.
+
+## Licence
+
+All rights reserved. See [LICENSE](LICENSE) for details.
